@@ -1,0 +1,89 @@
+.hero-section {
+  position: relative;
+  height: 100vh;
+  width: 100%;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.background-video {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 0;
+}
+
+.overlay-text-video {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+  color: white;
+}
+
+.overlay-text-video h1 {
+  font-size: 40px;
+  width: 480px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.overlay-text-video p {
+  font-size: 16px;
+  margin-bottom: 20px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.learn-more-btn {
+  background: white;
+  color: black;
+  display: flex;
+  gap: 10px;
+  margin: 0 auto;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 50px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.learn-more-btn:hover {
+  background-color: #ddd;
+}
+
+.count-box {
+  position: absolute;
+  bottom: 0;
+  background: white;
+  color: black;
+  width: 70%;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 20px 30px;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  border-radius: 12px 12px 0 0;
+  box-shadow: 0 -4px 10px rgba(0, 0, 0, 0.1);
+  z-index: 2;
+}
+
+.countNum h2 {
+  font-size: 40px;
+  margin: 0;
+  font-family: "Poppins";
+}
+
+.countNum p {
+  margin-top: 5px;
+  font-size: 15px;
+  text-align: center;
+  font-family: "Poppins";
+}

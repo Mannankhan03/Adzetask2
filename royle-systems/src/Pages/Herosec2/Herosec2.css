@@ -1,0 +1,121 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap");
+
+.who-we-are-section {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 80px;
+  margin-top: 40px;
+  padding: 60px 10%;
+  font-family: "Poppins", sans-serif;
+}
+
+.image-column {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+.tall-image {
+  width: 220px;
+  height: 400px;
+  object-fit: cover;
+  border-radius: 20px;
+  display: block;
+}
+
+.bottom-right-image {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  margin-top: 80px;
+  align-items: flex-start;
+}
+
+.square-image {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.video-box {
+  width: 150px;
+  height: 150px;
+  background: linear-gradient(to right, #0022ff, #3b3bff);
+  color: white;
+  border-radius: 12px;
+  padding: 10px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.video-text {
+  padding: 10px 10px;
+  font-size: 13px;
+  max-width: 100px;
+  line-height: 1.4;
+}
+
+.video-desc {
+  font-weight: 400;
+}
+
+.play-button {
+  background: white;
+  color: #1400ff;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-size: 25px;
+  position: absolute;
+  bottom: 15px;
+  left: 18px;
+  cursor: pointer;
+}
+
+.text-column {
+  max-width: 500px;
+}
+
+.text-column h2 {
+  font-size: 40px;
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+.highlight {
+  color: #fe001b;
+  font-weight: 700;
+}
+
+.desc {
+  font-size: 15px;
+  color: #333;
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
+
+.learn-more-btn-herosec2 {
+  padding: 12px 24px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border: 1px solid #ddd;
+  border-radius: 30px;
+  background: white;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.learn-more-btn:hover {
+  background: #f2f2f2;
+}
+
